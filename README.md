@@ -1,28 +1,6 @@
-# Electricity Consumption Prediction Using Multiple Linear Regression
+# Appliance Energy Predictor
+Streamlit app using Multiple Linear Regression (roll no. AD3266).
 
-## Activity 1 – CIE 2
+Run locally: `pip install -r requirements.txt` then `streamlit run app.py`
 
-**Student Roll Number:** AD3266
-
-### Project Description
-This project uses Multiple Linear Regression to predict household appliance energy consumption using numerical environmental features.
-
-### Dataset
-Appliances Energy Prediction Dataset – UCI Machine Learning Repository
-
-https://archive.ics.uci.edu/dataset/374/appliances-energy-prediction
-
-### Algorithm
-Multiple Linear Regression
-
-### Evaluation Metrics
-- MAE
-- MSE
-- RMSE
-- R² Score
-
-### Repository
-https://github.com/complexiota
-
-### Notebook
-See the uploaded Jupyter Notebook in this repository.
+Data: Candanedo, L. (2017). Appliances Energy Prediction. UCI. https://doi.org/10.24432/C5VC8G (CC BY 4.0)
